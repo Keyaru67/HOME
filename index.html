@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home Service</title>
+
+  <!-- Icon set -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="https://png.pngtree.com/png-vector/20230511/ourmid/pngtree-home-service-logo-vector-png-image_7095332.png" alt="logo" class="logo" />
+        <span class="brand-title">Home Service</span>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="team.html" class="nav-link">Our Team</a>
+
+        <button id="mobileToggle" class="mobile-toggle" aria-label="menu">
+          <i class="fa fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-inner container">
+      <div class="hero-left">
+        <h1 class="hero-title">HOME SERVICE</h1>
+        <p class="hero-sub">Find Local Home Service Experts Near You</p>
+      </div>
+      <div class="hero-art">
+        <img src="https://thearchitecturedesigns.com/wp-content/uploads/2020/07/Home-Services-1.jpg" alt="tools illustration" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES (JSON LOADED) -->
+  <section id="services" class="services container">
+    <div id="serviceContainer" class="service-cards"></div>
+  </section>
+
+  <!-- Wave divider -->
+  <section class="wave-divider">
+    <div class="container">
+      <h2 class="weve-got-you">WE'VE GOT YOU!</h2>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="features container">
+    <div class="features-grid">
+      <div class="feature"><i class="fa fa-handshake fa-3x"></i><h3>Professional Maintenance Plan</h3><p>Schedule routine inspections and cleaning to prevent costly problems.</p></div>
+      <div class="feature"><i class="fa fa-leaf fa-3x"></i><h3>Eco-Friendly Practices</h3><p>Environmentally responsible disposal and cleaning methods.</p></div>
+      <div class="feature"><i class="fa fa-circle-check fa-3x"></i><h3>Free Consultations</h3><p>Discuss concerns without financial commitment.</p></div>
+      <div class="feature"><i class="fa fa-users fa-3x"></i><h3>Skilled Staff</h3><p>Expert technicians equipped to handle modern systems.</p></div>
+      <div class="feature"><i class="fa fa-briefcase fa-3x"></i><h3>Technological Advancements</h3><p>Utilize modern tools for efficient and accurate solutions.</p></div>
+      <div class="feature"><i class="fa fa-clock fa-3x"></i><h3>24/7 Emergency Service</h3><p>Get immediate assistance for urgent problems anytime.</p></div>
+    </div>
+  </section>
+
+  <!-- LOCATION MAP -->
+  <section id="location" class="location container">
+    <h2>Our Location</h2>
+    <div id="map" style="height:400px; width:100%; border-radius:12px; margin-top:16px;"></div>
+  </section>
+
+  <!-- Modal Form -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button id="modalClose" class="modal-close" aria-label="close"><i class="fa fa-times"></i></button>
+      <h3>Request Service</h3>
+
+      <form id="requestForm" class="form">
+        <label for="fullname">Full name</label>
+        <input id="fullname" name="fullname" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="serviceChoice">Service</label>
+        <input id="serviceChoice" name="serviceChoice" type="text" readonly />
+
+        <label for="price">Price</label>
+        <input id="price" name="price" type="text" readonly />
+
+        <label for="datePref">Preferred date</label>
+        <input id="datePref" name="datePref" type="date" />
+
+        <label for="address">Address</label>
+        <input id="address" name="address" type="text" placeholder="Enter your address" required />
+
+        <label for="details">Details</label>
+        <textarea id="details" name="details" rows="3"></textarea>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn-primary">Send Request</button>
+          <button type="button" id="cancelBtn" class="btn-link">Cancel</button>
+        </div>
+
+        <div id="formMsg" class="form-msg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Home Service</div>
+      <div>Contact: <a href="mailto:princeangelo250@gmail.com">princeangelo250@gmail.com</a></div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

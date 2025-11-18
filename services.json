@@ -1,0 +1,26 @@
+[
+  {
+    "title": "CARPENTRY",
+    "price": 500,
+    "image": "https://tse1.mm.bing.net/th/id/OIP.-Xe9z9GCWqTdul3xRsM4rgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "serviceName": "Carpentry"
+  },
+  {
+    "title": "CLEANING",
+    "price": 300,
+    "image": "https://hgtvhome.sndimg.com/content/dam/images/hgtv/fullset/2016/4/0/iStock-77767137_cleaning-supplies.jpg",
+    "serviceName": "Cleaning"
+  },
+  {
+    "title": "ELECTRICAL",
+    "price": 400,
+    "image": "https://tse4.mm.bing.net/th/id/OIP.eSGbL9rkv0_8XlZWacwUiQHaE8",
+    "serviceName": "Electrical"
+  },
+  {
+    "title": "PLUMBING",
+    "price": 350,
+    "image": "https://starsunfolded.info/wp-content/uploads/2024/03/Johnny-Sins.webp",
+    "serviceName": "Plumbing"
+  }
+]
